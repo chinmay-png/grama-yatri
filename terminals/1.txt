@@ -1,0 +1,7 @@
+---
+pid: 1718
+cwd: /Users/chinmaydhoolimane
+---
+/etc/zshrc:7: command not found: locale
+/private/var/folders/dh/0wpv2l355sq20fyy7d657f2w0000gn/T/chinmaydhoolimane-cursor-zsh/.zshrc:118: command not found: sed
+chinmaydhoolimane@Chinmays-MacBook-Air ~ %

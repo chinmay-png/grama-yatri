@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.GramaYatri" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gy_green_light</item>
+        <item name="colorSecondary">@color/gy_blue_light</item>
+        <item name="android:statusBarColor">@color/gy_black</item>
+        <item name="android:navigationBarColor">@color/gy_black</item>
+        <item name="android:windowBackground">@color/gy_black</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">true</item>
+    </style>
+
+    <style name="Theme.GramaYatri.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:statusBarColor">@color/gy_black</item>
+        <item name="android:navigationBarColor">@color/gy_black</item>
+    </style>
+
+</resources>
+

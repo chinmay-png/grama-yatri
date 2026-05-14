@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "1234567890",
+    "project_id": "grama-yatri-mock",
+    "storage_bucket": "grama-yatri-mock.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1234567890:android:mockid",
+        "android_client_info": {
+          "package_name": "com.gramayatri.app"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "mock-api-key"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

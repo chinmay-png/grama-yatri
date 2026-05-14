@@ -1,0 +1,78 @@
+{
+  "routes": {
+    "tumakuru_sira": {
+      "routeName": "Tumakuru → Sira Route",
+      "villagesCount": 4,
+      "busStatusText": "Bus currently near Kallambella",
+      "etaStatusText": "ETA to Sira: 15 mins",
+      "lastPingAtMs": 1715420000000,
+      "stops": {
+        "tumakuru": { "name": "Tumakuru", "sequence": 1 },
+        "kora": { "name": "Kora", "sequence": 2 },
+        "kallambella": { "name": "Kallambella", "sequence": 3 },
+        "sira": { "name": "Sira", "sequence": 4 }
+      },
+      "livePings": {
+        "ping_001": {
+          "pingId": "ping_001",
+          "routeId": "tumakuru_sira",
+          "stopId": "kallambella",
+          "stopName": "Kallambella",
+          "reporterName": "Ravi",
+          "reporterVillage": "Kora",
+          "pingType": "REACHED_STOP",
+          "createdAtMs": 1715420000000
+        }
+      }
+    },
+    "hassan_belur": {
+      "routeName": "Hassan → Belur Route",
+      "villagesCount": 5,
+      "busStatusText": "",
+      "etaStatusText": "",
+      "lastPingAtMs": 0
+    },
+    "mandya_maddur": {
+      "routeName": "Mandya → Maddur Route",
+      "villagesCount": 5,
+      "busStatusText": "",
+      "etaStatusText": "",
+      "lastPingAtMs": 0
+    },
+    "chitradurga_hiriyur": {
+      "routeName": "Chitradurga → Hiriyur Route",
+      "villagesCount": 6,
+      "busStatusText": "",
+      "etaStatusText": "",
+      "lastPingAtMs": 0
+    },
+    "shivamogga_sagar": {
+      "routeName": "Shivamogga → Sagar Route",
+      "villagesCount": 6,
+      "busStatusText": "",
+      "etaStatusText": "",
+      "lastPingAtMs": 0
+    }
+  },
+  "alerts": {
+    "alert_001": {
+      "alertId": "alert_001",
+      "routeId": "tumakuru_sira",
+      "title": "Morning Sira Bus canceled today.",
+      "message": "Reported cancellation for morning bus on Tumakuru → Sira route.",
+      "severity": "CRITICAL",
+      "createdAtMs": 1715420000000,
+      "reportedBy": "Ravi"
+    }
+  },
+  "users": {
+    "user_ravi": {
+      "name": "Ravi",
+      "village": "Kora",
+      "reportsSubmitted": 12,
+      "trustScore": 72,
+      "favoriteRouteId": "tumakuru_sira"
+    }
+  }
+}
+

@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Grama-Yatri</string>
+    <string name="app_subtitle">Community Powered Rural Mobility</string>
+
+    <string name="action_search">Search</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_profile">Profile</string>
+    <string name="action_alerts">Alerts</string>
+
+    <string name="login_title">Welcome</string>
+    <string name="login_hint_name">Your name</string>
+    <string name="login_hint_village">Your village</string>
+    <string name="login_continue">Continue</string>
+
+    <string name="home_title">Dashboard</string>
+    <string name="routes_nearby">Nearby routes</string>
+    <string name="active_buses_today">Active buses today</string>
+    <string name="emergency_alerts">Emergency alerts</string>
+
+    <string name="route_details_title">Route details</string>
+    <string name="ping_on_bus">I Am On The Bus</string>
+    <string name="ping_passed_me">Bus Just Passed Me</string>
+    <string name="ping_reached_stop">Bus Reached This Stop</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="save">Save</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="alerts_title">Alerts</string>
+</resources>
+

@@ -1,0 +1,9 @@
+<resources>
+    <style name="TextAppearance.GramaYatri.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.GramaYatri.Subtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:alpha">0.9</item>
+    </style>
+</resources>
+

@@ -1,0 +1,4 @@
+<resources>
+    <bool name="config_enable_dark_mode_toggle">true</bool>
+</resources>
+

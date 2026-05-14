@@ -1,0 +1,13 @@
+<resources>
+    <color name="gy_green">#1B5E20</color>
+    <color name="gy_green_light">#2E7D32</color>
+    <color name="gy_blue">#0D47A1</color>
+    <color name="gy_blue_light">#1565C0</color>
+    <color name="gy_white">#FFFFFF</color>
+    <color name="gy_black">#121212</color>
+    <color name="gy_bg">#F6F8F6</color>
+    <color name="gy_card">#FFFFFF</color>
+    <color name="gy_warning">#F9A825</color>
+    <color name="gy_danger">#C62828</color>
+</resources>
+

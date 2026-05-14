@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <bool name="config_enable_dark_mode_toggle">true</bool>
+    <color name="gy_bg">#F6F8F6</color>
+    <color name="gy_black">#121212</color>
+    <color name="gy_blue">#0D47A1</color>
+    <color name="gy_blue_light">#1565C0</color>
+    <color name="gy_card">#FFFFFF</color>
+    <color name="gy_danger">#C62828</color>
+    <color name="gy_green">#1B5E20</color>
+    <color name="gy_green_light">#2E7D32</color>
+    <color name="gy_warning">#F9A825</color>
+    <color name="gy_white">#FFFFFF</color>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_spacing">12dp</dimen>
+    <dimen name="screen_padding">16dp</dimen>
+    <item name="nav_host_fragment" type="id"/>
+    <string name="action_alerts">Alerts</string>
+    <string name="action_profile">Profile</string>
+    <string name="action_search">Search</string>
+    <string name="action_settings">Settings</string>
+    <string name="active_buses_today">Active buses today</string>
+    <string name="alerts_title">Alerts</string>
+    <string name="app_name">Grama-Yatri</string>
+    <string name="app_subtitle">Community Powered Rural Mobility</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="emergency_alerts">Emergency alerts</string>
+    <string name="gcm_defaultSenderId" translatable="false">1234567890</string>
+    <string name="google_api_key" translatable="false">mock-api-key</string>
+    <string name="google_app_id" translatable="false">1:1234567890:android:mockid</string>
+    <string name="google_crash_reporting_api_key" translatable="false">mock-api-key</string>
+    <string name="google_storage_bucket" translatable="false">grama-yatri-mock.appspot.com</string>
+    <string name="home_title">Dashboard</string>
+    <string name="login_continue">Continue</string>
+    <string name="login_hint_name">Your name</string>
+    <string name="login_hint_village">Your village</string>
+    <string name="login_title">Welcome</string>
+    <string name="ping_on_bus">I Am On The Bus</string>
+    <string name="ping_passed_me">Bus Just Passed Me</string>
+    <string name="ping_reached_stop">Bus Reached This Stop</string>
+    <string name="profile_title">Profile</string>
+    <string name="project_id" translatable="false">grama-yatri-mock</string>
+    <string name="route_details_title">Route details</string>
+    <string name="routes_nearby">Nearby routes</string>
+    <string name="save">Save</string>
+    <string name="settings_title">Settings</string>
+    <style name="TextAppearance.GramaYatri.Subtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:alpha">0.9</item>
+    </style>
+    <style name="TextAppearance.GramaYatri.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.GramaYatri" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gy_green</item>
+        <item name="colorSecondary">@color/gy_blue</item>
+        <item name="android:statusBarColor">@color/gy_green</item>
+        <item name="android:navigationBarColor">@color/gy_white</item>
+        <item name="android:windowBackground">@color/gy_bg</item>
+        <item name="materialCardViewStyle">@style/Widget.GramaYatri.Card</item>
+        <item name="android:forceDarkAllowed" ns1:targetApi="q">true</item>
+    </style>
+    <style name="Theme.GramaYatri.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:statusBarColor">@color/gy_green</item>
+        <item name="android:navigationBarColor">@color/gy_green</item>
+    </style>
+    <style name="Widget.GramaYatri.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+</resources>
